@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HACKER NETWORK | IMEI CHECKER</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="matrix-bg" id="matrix-bg"></div>
+    <div class="terminal-container">
+        <header>
+            <div class="logo">HACKER NETWORK</div>
+            <div class="status-bar">
+                <span class="status-node">SYSTEM: ONLINE</span>
+                <span class="status-node">NODE: 0x7F4A</span>
+                <span class="status-node">SECURE: YES</span>
+            </div>
+        </header>
+
+        <main>
+            <div class="input-section">
+                <h1>// IMEI_DETECTION_SYSTEM</h1>
+                <p class="description">Enter target device IMEI to intercept specifications and network status.</p>
+                <div class="terminal-input-group">
+                    <span class="prompt">></span>
+                    <input type="text" id="imei-input" placeholder="ENTER 15-DIGIT IMEI..." maxlength="15">
+                    <button id="check-btn">EXECUTE</button>
+                </div>
+            </div>
+
+            <div id="loading" class="loading-container hidden">
+                <div class="glitch" data-text="INTERCEPTING DATA...">INTERCEPTING DATA...</div>
+                <div class="progress-bar">
+                    <div class="progress-fill"></div>
+                </div>
+            </div>
+
+            <div id="result-container" class="result-container hidden">
+                <!-- Results will be injected here -->
+            </div>
+        </main>
+
+        <footer>
+            <div class="footer-info">© 2026 HACKER NETWORK | DEVELOPED BY MANUS AI</div>
+            <div class="footer-links">
+                <span>ENCRYPTED_CONNECTION</span>
+                <span>V_2.4.0</span>
+            </div>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

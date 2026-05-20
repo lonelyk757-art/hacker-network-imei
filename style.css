@@ -1,0 +1,243 @@
+:root {
+    --primary: #00ff41;
+    --primary-dim: rgba(0, 255, 65, 0.2);
+    --bg: #0d0208;
+    --text: #00ff41;
+    --error: #ff003c;
+    --border: #003b00;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: 'Fira Code', monospace;
+    overflow-x: hidden;
+    height: 100vh;
+}
+
+.matrix-bg {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    background: radial-gradient(circle at center, #003b00 0%, #0d0208 100%);
+    opacity: 0.15;
+}
+
+.terminal-container {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 20px;
+    border: 1px solid var(--border);
+    background: rgba(13, 2, 8, 0.9);
+    box-shadow: 0 0 30px rgba(0, 255, 65, 0.1);
+    min-height: calc(100vh - 40px);
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 15px;
+    margin-bottom: 30px;
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 1.5em;
+    letter-spacing: 2px;
+    text-shadow: 0 0 10px var(--primary);
+}
+
+.status-bar {
+    font-size: 0.8em;
+}
+
+.status-node {
+    margin-left: 15px;
+    padding: 2px 8px;
+    background: var(--primary-dim);
+    border: 1px solid var(--primary);
+}
+
+main {
+    flex-grow: 1;
+}
+
+.input-section h1 {
+    font-size: 2em;
+    margin-bottom: 10px;
+}
+
+.description {
+    color: #008f11;
+    margin-bottom: 25px;
+}
+
+.terminal-input-group {
+    display: flex;
+    align-items: center;
+    background: rgba(0, 59, 0, 0.1);
+    border: 1px solid var(--primary);
+    padding: 10px;
+}
+
+.prompt {
+    font-weight: bold;
+    margin-right: 15px;
+}
+
+input {
+    flex-grow: 1;
+    background: transparent;
+    border: none;
+    color: var(--text);
+    font-family: 'Fira Code', monospace;
+    font-size: 1.2em;
+    outline: none;
+}
+
+button {
+    background: var(--primary);
+    color: var(--bg);
+    border: none;
+    padding: 10px 25px;
+    font-family: 'Fira Code', monospace;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background: #ffffff;
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.5);
+}
+
+.loading-container {
+    text-align: center;
+    margin-top: 50px;
+}
+
+.hidden {
+    display: none;
+}
+
+.glitch {
+    font-size: 1.5em;
+    position: relative;
+    display: inline-block;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 4px;
+    background: var(--border);
+    margin-top: 20px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    width: 0%;
+    height: 100%;
+    background: var(--primary);
+    animation: progress 2s infinite ease-in-out;
+}
+
+@keyframes progress {
+    0% { width: 0%; }
+    50% { width: 100%; }
+    100% { width: 0%; }
+}
+
+.result-container {
+    margin-top: 40px;
+    border: 1px solid var(--border);
+    padding: 20px;
+    animation: fadeIn 0.5s ease-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.result-header {
+    display: flex;
+    gap: 20px;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+}
+
+.device-photo {
+    width: 120px;
+    height: auto;
+    border: 1px solid var(--primary);
+}
+
+.device-info h2 {
+    color: #ffffff;
+    margin-bottom: 5px;
+}
+
+.data-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 15px;
+}
+
+.data-item {
+    padding: 10px;
+    background: rgba(0, 59, 0, 0.05);
+    border-left: 2px solid var(--primary);
+}
+
+.data-label {
+    font-size: 0.7em;
+    color: #008f11;
+    text-transform: uppercase;
+}
+
+.data-value {
+    font-size: 1em;
+    word-break: break-all;
+}
+
+footer {
+    margin-top: 40px;
+    padding-top: 15px;
+    border-top: 1px solid var(--border);
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.7em;
+    color: #008f11;
+}
+
+@media (max-width: 600px) {
+    .terminal-container {
+        margin: 0;
+        min-height: 100vh;
+        border: none;
+    }
+    
+    .status-bar {
+        display: none;
+    }
+    
+    .result-header {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+}
