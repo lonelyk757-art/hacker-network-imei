@@ -33,8 +33,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
     async function imeiCheck(imei) {
         try {
-            // Using a CORS proxy for browser-side fetch if needed, 
-            // but first trying direct fetch as per original script logic.
             const res = await fetch(
                 `https://dash.imei.info/api/check/0/?imei=${encodeURIComponent(imei)}&API_KEY=f43f0d0c-27b0-408a-abd0-585fabea6adf`,
                 {

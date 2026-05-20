@@ -14,6 +14,10 @@ A high-tech, hacker-themed IMEI checker web application. Intercept device specif
 - `style.css`: Hacker-themed styling and animations.
 - `script.js`: IMEI checking logic and dynamic UI updates.
 
+## 🔗 Official Links
+- **WhatsApp Channel:** [Join Here](https://whatsapp.com/channel/0029VbAH7YzHbFV1Sa4c980d)
+- **Official Website:** [hackernetworkyt.vercel.app](https://hackernetworkyt.vercel.app)
+
 ## 🛠️ How to Use
 1. Enter a valid 15-digit IMEI in the terminal prompt.
 2. Click **EXECUTE** to begin the data interception.
@@ -23,4 +27,4 @@ A high-tech, hacker-themed IMEI checker web application. Intercept device specif
 This tool is for educational and informational purposes only. Use responsibly.
 
 ---
-*Developed by Manus AI for the HACKER NETWORK.*
+*Developed for the HACKER NETWORK.*
